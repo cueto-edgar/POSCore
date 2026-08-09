@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# entornos virtuales
+venv/
+.venv/
+env/
+
+# editores
+.vscode/
+.idea/
+
+# sistema
+.DS_Store
